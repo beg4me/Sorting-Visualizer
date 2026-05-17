@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Sorting Visualizer</h1>
+
+    <div class="controls">
+
+        <button onclick="generateArray()">
+            Generate Array
+        </button>
+
+        <button onclick="bubbleSort()">
+            Bubble Sort
+        </button>
+
+        <button onclick="selectionSort()">
+            Selection Sort
+        </button>
+
+        <button onclick="insertionSort()">
+            Insertion Sort
+        </button>
+
+        <button onclick="mergeSortStart()">
+            Merge Sort
+        </button>
+
+        <button onclick="quickSortStart()">
+            Quick Sort
+        </button>
+
+        <label>
+            Speed:
+            <input type="range" id="speed" min="1" max="100" value="50">
+        </label>
+
+        <label>
+            Size:
+            <input type="range" id="size" min="10" max="100" value="40">
+        </label>
+
+    </div>
+
+    <div id="array-container"></div>
+
+    <div class="info">
+        <h3 id="algo-name">Algorithm: None</h3>
+        <h3 id="time">Time: 0 ms</h3>
+    </div>
+    
+
+    <script src="script.js"></script>
+
+</body>
+</html>
